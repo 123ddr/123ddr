@@ -3,7 +3,7 @@
 ![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dumindu%20Dananjaya&fontSize=70&animation=fadeIn)
 
 ## 🚀 About Me
-- 🎓 Undergraduate student pursuing a BSc (Hons) in Software Engineering
+- 🎓 BSc (Hons) in Software Engineering
 - 💻 Full-stack developer with expertise in modern web technologies
 - 💻 Backend - Developer with Spring Boot
 - 🌟 Passionate about building scalable and innovative software solutions
